@@ -4,3 +4,29 @@
 .project img.project-photo{object-fit:cover;aspect-ratio:16/9}footer details{margin-top:12px}footer details p{margin:8px 0}
 
 .flagship-cover{margin:24px 0}.flagship-cover img{display:block;width:100%;height:auto;border-radius:12px}.flagship-cover figcaption{font-size:.85rem;margin-top:8px;opacity:.8}
+
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2.5vw, 26px);
+  margin-bottom: 18px;
+}
+.hero-identity h1 {
+  margin: 0;
+  min-width: 0;
+}
+.hero-headshot {
+  display: block;
+  flex: none;
+  width: clamp(56px, 10vw, 104px);
+  height: auto;
+  aspect-ratio: 1;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  object-fit: cover;
+}
+@media (max-width: 500px) {
+  .hero-identity h1 {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+}
