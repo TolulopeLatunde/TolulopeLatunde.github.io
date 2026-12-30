@@ -35,4 +35,9 @@
   .hero-headshot {
     order: 1;
   }
+  .flagship-cover img {
+    height: clamp(280px, 32vw, 380px);
+    object-fit: cover;
+    object-position: center 45%;
+  }
 }
