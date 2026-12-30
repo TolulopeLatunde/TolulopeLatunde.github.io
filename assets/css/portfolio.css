@@ -2,3 +2,5 @@
 .project img{height:auto;aspect-ratio:16/9;object-fit:contain;background:#f1f5f9}
 
 .project img.project-photo{object-fit:cover;aspect-ratio:16/9}footer details{margin-top:12px}footer details p{margin:8px 0}
+
+.flagship-cover{margin:24px 0}.flagship-cover img{display:block;width:100%;height:auto;border-radius:12px}.flagship-cover figcaption{font-size:.85rem;margin-top:8px;opacity:.8}
